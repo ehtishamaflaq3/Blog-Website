@@ -6,7 +6,7 @@
 
 -  User Registration and Login.
 -  Create and Explore Blog Posts.
--  Like and Interact with Blogs
+-  Like and Interact with Blogs.
 -  Comment System
 -  User Authentication
 -  Dark and Light Theme
