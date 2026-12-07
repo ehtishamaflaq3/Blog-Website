@@ -12,7 +12,7 @@
 -  Dark and Light Theme.
 -  Blog Search Interface.
 -  Responsive User Interface
--  Cloud-Based Media Management
+-  Cloud-Based Media Management.
 -  Live Frontend and Backend Deployment.
 
 
