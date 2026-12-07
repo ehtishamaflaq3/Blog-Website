@@ -10,7 +10,7 @@
 -  Comment System.
 -  User Authentication.
 -  Dark and Light Theme.
--  Blog Search Interface
+-  Blog Search Interface.
 -  Responsive User Interface
 -  Cloud-Based Media Management
 -  Live Frontend and Backend Deployment.
