@@ -8,7 +8,7 @@
 -  Create and Explore Blog Posts.
 -  Like and Interact with Blogs.
 -  Comment System.
--  User Authentication
+-  User Authentication.
 -  Dark and Light Theme
 -  Blog Search Interface
 -  Responsive User Interface
