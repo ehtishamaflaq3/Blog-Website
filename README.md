@@ -9,7 +9,7 @@
 -  Like and Interact with Blogs.
 -  Comment System.
 -  User Authentication.
--  Dark and Light Theme
+-  Dark and Light Theme.
 -  Blog Search Interface
 -  Responsive User Interface
 -  Cloud-Based Media Management
