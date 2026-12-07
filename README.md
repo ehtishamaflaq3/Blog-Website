@@ -13,7 +13,7 @@
 -  Blog Search Interface
 -  Responsive User Interface
 -  Cloud-Based Media Management
--  Live Frontend and Backend Deployment
+-  Live Frontend and Backend Deployment.
 
 
 ## Tech Stack
