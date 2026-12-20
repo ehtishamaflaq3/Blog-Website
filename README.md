@@ -4,8 +4,8 @@
 
 ## Features
 
--  User Registration and Login
--  Create and Explore Blog Posts
+-  User Registration and Login.
+-  Create and Explore Blog Posts.
 -  Like and Interact with Blogs.
 -  Comment System.
 -  User Authentication.
